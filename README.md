@@ -222,45 +222,7 @@ python -m build
 
 The wheel and source archive will be in `dist/`.
 
-## GitHub upload (first time)
 
-Create an **empty public repository** named `ailash-cli` under your GitHub account. Do not initialise it with a README or licence because these are already in this folder. Then:
-
-```bash
-git init
-git add .
-git status
-git commit -m "Initial release: AILASH CLI 1.0.0"
-git branch -M main
-git remote add origin https://github.com/ailashailash/ailash-cli.git
-git push -u origin main
-```
-
-If `origin` already exists:
-
-```bash
-git remote -v
-git remote set-url origin https://github.com/ailashailash/ailash-cli.git
-git push -u origin main
-```
-
-## Screenshots for GitHub
-
-Capture your real terminal after running these commands; do not publish screenshots containing API keys, usernames you want private, or personal file paths:
-
-```bash
-ailash --help
-ailash tag --help
-ailash rename --help
-```
-
-Save images in `screenshots/`, then add them to Git:
-
-```bash
-git add screenshots/
-git commit -m "Add CLI screenshots"
-git push
-```
 
 ## Known limitations
 
@@ -275,6 +237,4 @@ git push
 
 MIT. See [LICENSE](LICENSE).
 # ailash-cli
-# ailash-cli
-# ailash-cli
-# ailash-cli
+
